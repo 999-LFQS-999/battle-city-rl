@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E1B4B,50:7C3AED,100:EC4899&height=200&section=header&text=Battle%20City%20RL&fontSize=46&fontColor=F8FAFC&desc=Motor%202D%20en%20Pygame%20(GoF)%20%2B%20Agentes%20Autónomos%20PPO%20(Stable-Baselines3)&descSize=16&descColor=F3E8FF" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E1B4B,50:7C3AED,100:EC4899&height=200&section=header&text=Battle%20City%20RL&fontSize=46&fontColor=F8FAFC&desc=Motor%202D%20en%20Pygame%20%28GoF%29%20%2B%20Agentes%20Aut%C3%B3nomos%20PPO%20%28Stable-Baselines3%29&descSize=16&descColor=F3E8FF" width="100%" />
 
 # 🎮 Battle City RL — Motor 2D desde Cero + Agentes PPO Especialistas
 
-[![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white&style=for-the-badge)](https://www.python.org/) [![PyTorch](https://img.shields.io/badge/Deep%20RL-PyTorch%20CUDA-EE4C2C?logo=pytorch&logoColor=white&style=for-the-badge)](https://pytorch.org/) [![Stable-Baselines3](https://img.shields.io/badge/Algoritmo-PPO%20(SB3)-8B5CF6?style=for-the-badge)](https://stable-baselines3.readthedocs.io/) [![Gymnasium](https://img.shields.io/badge/Entorno-Gymnasium-10B981?style=for-the-badge)](https://gymnasium.farama.org/) [![Pygame](https://img.shields.io/badge/Motor%202D-Pygame%202.6%2B-F59E0B?style=for-the-badge)](https://www.pygame.org/) [![License](https://img.shields.io/badge/Licencia-MIT-4CAF50?style=for-the-badge)](LICENSE)
+[![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white&style=for-the-badge)](https://www.python.org/) [![PyTorch](https://img.shields.io/badge/Deep%20RL-PyTorch%20CUDA-EE4C2C?logo=pytorch&logoColor=white&style=for-the-badge)](https://pytorch.org/) [![Stable-Baselines3](https://img.shields.io/badge/Algoritmo-PPO%20%28SB3%29-8B5CF6?style=for-the-badge)](https://stable-baselines3.readthedocs.io/) [![Gymnasium](https://img.shields.io/badge/Entorno-Gymnasium-10B981?style=for-the-badge)](https://gymnasium.farama.org/) [![Pygame](https://img.shields.io/badge/Motor%202D-Pygame%202.6%2B-F59E0B?style=for-the-badge)](https://www.pygame.org/) [![License](https://img.shields.io/badge/Licencia-MIT-4CAF50?style=for-the-badge)](LICENSE)
 
 </div>
 
