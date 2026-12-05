@@ -19,8 +19,8 @@
 ## 🏛️ Arquitectura: Motor de Juego Desacoplado + Bucle RL
 
 ```mermaid
-graph TD
-    subgraph Motor ["MOTOR 2D PURO - src/game/ (HEADLESS COMPATIBLE)"]
+flowchart TD
+    subgraph Motor["MOTOR 2D PURO - src/game/ (HEADLESS COMPATIBLE)"]
         A["Config (Singleton: Grilla 26x26 / 832x832 px)"]
         B["Factories (Tanque / Bala / PowerUp)"]
         C["Juego Core (Física, Colisiones, Muros, Águila)"]
@@ -28,7 +28,7 @@ graph TD
         E["Renderer Pygame (Activado solo en evaluación/juego)"]
     end
 
-    subgraph RL ["ECOSISTEMA GYMNASIUM + PPO - src/environment/"]
+    subgraph RL["ECOSISTEMA GYMNASIUM + PPO - src/environment/"]
         F["BattleCityEnv (Obs 44D normalizada / 6 Acciones)"]
         G["6 Entornos Especialistas (Agresivo, Defensivo, PvP, 1vs1)"]
         H["Stable-Baselines3 PPO (PyTorch GPU CUDA)"]
